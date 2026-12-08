@@ -1,8 +1,23 @@
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import {
+  AnimatePresence,
+  motion,
+  type Variants,
+} from "framer-motion";
 import { FaStar } from "react-icons/fa";
 import { HiArrowUpRight, HiXMark } from "react-icons/hi2";
+
+interface FoodItem {
+  id: number;
+  name: string;
+  category: string;
+  description: string;
+  price: number;
+  rating: number;
+  tag: string;
+  image: string;
+}
 
 const categories = [
   "All",
@@ -15,214 +30,186 @@ const categories = [
   "Drinks",
 ];
 
-const foods = [
+const foods: FoodItem[] = [
   {
     id: 1,
     name: "Salmon Sushi Platter",
     category: "Japanese",
-    description:
-      "Fresh salmon, perfectly seasoned rice and authentic Japanese flavors.",
+    description: "Fresh salmon, perfectly seasoned rice and authentic Japanese flavors.",
     price: 850,
     rating: 4.9,
     tag: "Chef's Special",
-    image:
-      "https://images.unsplash.com/photo-1579871494447-9811cf80d66e?w=900",
+    image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66e?w=900",
   },
   {
     id: 2,
     name: "Japanese Ramen",
     category: "Japanese",
-    description:
-      "Rich traditional broth with noodles, egg and fresh toppings.",
+    description: "Rich traditional broth with noodles, egg and fresh toppings.",
     price: 650,
     rating: 4.8,
     tag: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900",
+    image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900",
   },
   {
     id: 3,
     name: "Crispy Dumplings",
     category: "Chinese",
-    description:
-      "Golden crispy dumplings served with our signature dipping sauce.",
+    description: "Golden crispy dumplings served with our signature dipping sauce.",
     price: 450,
     rating: 4.7,
     tag: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=900",
+    image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=900",
   },
   {
     id: 4,
     name: "Chinese Fried Rice",
     category: "Chinese",
-    description:
-      "Fragrant fried rice tossed with fresh vegetables and special spices.",
+    description: "Fragrant fried rice tossed with fresh vegetables and special spices.",
     price: 520,
     rating: 4.8,
     tag: "",
-    image:
-      "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=900",
+    image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=900",
   },
   {
     id: 5,
     name: "Classic Margherita",
     category: "Fast Food",
-    description:
-      "Fresh mozzarella, tomato sauce and aromatic basil on crispy crust.",
+    description: "Fresh mozzarella, tomato sauce and aromatic basil on crispy crust.",
     price: 750,
     rating: 4.8,
     tag: "Signature",
-    image:
-      "https://images.unsplash.com/photo-1579751626657-72bc17010498?w=900",
+    image: "https://images.unsplash.com/photo-1579751626657-72bc17010498?w=900",
   },
   {
     id: 6,
     name: "Gourmet Beef Burger",
     category: "Fast Food",
-    description:
-      "Juicy beef patty with melted cheese, lettuce and house-made sauce.",
+    description: "Juicy beef patty with melted cheese, lettuce and house-made sauce.",
     price: 590,
     rating: 4.9,
     tag: "Chef's Special",
-    image:
-      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900",
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900",
   },
   {
     id: 7,
     name: "Creamy Alfredo Pasta",
     category: "Italian",
-    description:
-      "Silky parmesan cream sauce with perfectly cooked Italian pasta.",
+    description: "Silky parmesan cream sauce with perfectly cooked Italian pasta.",
     price: 680,
     rating: 4.8,
     tag: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=900",
+    image: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=900",
   },
   {
     id: 8,
     name: "Italian Spaghetti",
     category: "Italian",
-    description:
-      "Classic spaghetti with rich tomato sauce and fresh herbs.",
+    description: "Classic spaghetti with rich tomato sauce and fresh herbs.",
     price: 620,
     rating: 4.7,
     tag: "",
-    image:
-      "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900",
+    image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900",
   },
   {
     id: 9,
     name: "Grilled Premium Steak",
     category: "Main Course",
-    description:
-      "Premium grilled steak served with seasonal vegetables and sauce.",
+    description: "Premium grilled steak served with seasonal vegetables and sauce.",
     price: 1450,
     rating: 5.0,
     tag: "Signature",
-    image:
-      "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900",
+    image: "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900",
   },
   {
     id: 10,
     name: "Herb Roasted Chicken",
     category: "Main Course",
-    description:
-      "Tender roasted chicken seasoned with herbs and special spices.",
+    description: "Tender roasted chicken seasoned with herbs and special spices.",
     price: 980,
     rating: 4.8,
     tag: "",
-    image:
-      "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=900",
+    image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=900",
   },
   {
     id: 11,
     name: "Chocolate Delight",
     category: "Desserts",
-    description:
-      "Decadent chocolate dessert with a smooth and rich finish.",
+    description: "Decadent chocolate dessert with a smooth and rich finish.",
     price: 380,
     rating: 4.9,
     tag: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900",
+    image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900",
   },
   {
     id: 12,
     name: "Classic Cheesecake",
     category: "Desserts",
-    description:
-      "Creamy baked cheesecake with a buttery biscuit base.",
+    description: "Creamy baked cheesecake with a buttery biscuit base.",
     price: 350,
     rating: 4.8,
     tag: "",
-    image:
-      "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900",
+    image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900",
   },
   {
     id: 13,
     name: "Fresh Fruit Mocktail",
     category: "Drinks",
-    description:
-      "Refreshing fruit blend with a delightful tropical taste.",
+    description: "Refreshing fruit blend with a delightful tropical taste.",
     price: 280,
     rating: 4.7,
     tag: "Signature",
-    image:
-      "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=900",
+    image: "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=900",
   },
   {
     id: 14,
     name: "Iced Coffee",
     category: "Drinks",
-    description:
-      "Smooth chilled coffee with creamy milk and rich coffee flavor.",
+    description: "Smooth chilled coffee with creamy milk and rich coffee flavor.",
     price: 250,
     rating: 4.8,
     tag: "",
-    image:
-      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900",
+    image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900",
   },
   {
     id: 15,
     name: "Crispy Chicken Wings",
     category: "Fast Food",
-    description:
-      "Crispy golden wings tossed in our special signature sauce.",
+    description: "Crispy golden wings tossed in our special signature sauce.",
     price: 480,
     rating: 4.8,
     tag: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=900",
+    image: "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=900",
   },
   {
     id: 16,
     name: "Tempura Prawns",
     category: "Japanese",
-    description:
-      "Lightly battered prawns fried until golden and perfectly crispy.",
+    description: "Lightly battered prawns fried until golden and perfectly crispy.",
     price: 720,
     rating: 4.9,
     tag: "Chef's Special",
-    image:
-      "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=900",
+    image: "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=900",
   },
 ];
 
-const cardVariants = {
+const cardVariants: Variants = {
   hidden: { opacity: 0, y: 25 },
   visible: {
     opacity: 1,
     y: 0,
     transition: { duration: 0.45, ease: "easeOut" },
   },
-  exit: { opacity: 0, y: 15, transition: { duration: 0.2 } },
+  exit: {
+    opacity: 0,
+    y: 15,
+    transition: { duration: 0.2 },
+  },
 };
 
 const Menu = () => {
   const [activeCategory, setActiveCategory] = useState("All");
-  const [selectedFood, setSelectedFood] = useState(null);
+  const [selectedFood, setSelectedFood] = useState<FoodItem | null>(null);
 
   const filteredFoods =
     activeCategory === "All"
@@ -232,9 +219,8 @@ const Menu = () => {
   return (
     <section
       id="menu"
-      className="relative overflow-hidden  bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] text-[#f5f1e8] py-20 sm:py-24"
+      className="relative overflow-hidden bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] py-20 text-[#f5f1e8] sm:py-24"
     >
-      {/* Background Shadow */}
       <div className="pointer-events-none absolute -left-40 top-40 h-[450px] w-[450px] rounded-full bg-[#29231a]/20 blur-[130px]" />
       <div className="pointer-events-none absolute -right-40 bottom-20 h-[400px] w-[400px] rounded-full bg-[#29231a]/15 blur-[130px]" />
 
@@ -305,7 +291,6 @@ const Menu = () => {
                 whileHover={{ y: -6 }}
                 className="group overflow-hidden rounded-xl border border-white/10 bg-[#121212] shadow-[0_8px_25px_rgba(0,0,0,0.25)] transition-colors duration-300 hover:border-[#D6AD45]/40"
               >
-                {/* Image */}
                 <div className="relative h-[220px] overflow-hidden">
                   <img
                     src={food.image}
@@ -328,7 +313,6 @@ const Menu = () => {
                   </div>
                 </div>
 
-                {/* Content */}
                 <div className="p-5">
                   <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6AD45]">
                     {food.category}
@@ -384,7 +368,6 @@ const Menu = () => {
                 onClick={(e) => e.stopPropagation()}
                 className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#D6AD45]/25 bg-[#121212] shadow-[0_20px_80px_rgba(0,0,0,0.7)]"
               >
-                {/* Close Button */}
                 <button
                   onClick={() => setSelectedFood(null)}
                   aria-label="Close food details"
@@ -393,7 +376,6 @@ const Menu = () => {
                   <HiXMark className="text-xl" />
                 </button>
 
-                {/* Food Image */}
                 <div className="relative h-56 overflow-hidden sm:h-72">
                   <img
                     src={selectedFood.image}
@@ -410,7 +392,6 @@ const Menu = () => {
                   )}
                 </div>
 
-                {/* Food Details */}
                 <div className="px-6 pb-7 pt-2 sm:px-8">
                   <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-[#D6AD45]">
                     {selectedFood.category}

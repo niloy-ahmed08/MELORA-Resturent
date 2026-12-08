@@ -8,7 +8,6 @@ import {
   HiOutlineSparkles,
   HiHeart,
   HiCheckBadge,
-  HiLightBulb,
   HiStar,
 } from "react-icons/hi2";
 
@@ -84,18 +83,15 @@ const About = () => {
   return (
     <section
       id="about"
-      className="relative overflow-hidden  bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] text-[#f5f1e8] py-20 sm:py-24"
+      className="relative overflow-hidden bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] py-20 text-[#f5f1e8] sm:py-24"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute -left-40 top-40 h-80 w-80 rounded-full bg-[#D6AD45]/[0.06] blur-[120px]" />
       <div className="pointer-events-none absolute -right-40 bottom-20 h-80 w-80 rounded-full bg-[#D6AD45]/[0.05] blur-[120px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
-
         {/* ABOUT INTRO */}
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
-
-          {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, y: 35 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -175,7 +171,6 @@ const About = () => {
           className="mt-16 rounded-2xl border border-[#D6AD45]/25 bg-[#111111] px-5 py-5 shadow-[0_15px_45px_rgba(0,0,0,0.3)] sm:px-8 sm:py-6"
         >
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr] lg:items-center lg:gap-6">
-
             <div className="border-b border-white/10 pb-4 lg:border-b-0 lg:border-r lg:pb-0 lg:pr-6">
               <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D6AD45]">
                 Get to Know Us
@@ -217,8 +212,6 @@ const About = () => {
           className="mt-24 overflow-hidden rounded-3xl border border-white/10 bg-[#111111] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
         >
           <div className="grid lg:grid-cols-[0.85fr_1.15fr]">
-
-            {/* Left Side */}
             <div className="flex flex-col justify-center border-b border-white/10 p-7 sm:p-10 lg:border-b-0 lg:border-r lg:p-12">
               <span className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#D6AD45]">
                 Our Philosophy
@@ -243,7 +236,6 @@ const About = () => {
               </div>
             </div>
 
-            {/* Right Side */}
             <div className="divide-y divide-white/10 p-6 sm:p-10">
               {guides.map((item, index) => (
                 <div
@@ -397,7 +389,6 @@ const About = () => {
             </div>
           </div>
         </motion.div>
-
       </div>
     </section>
   );
