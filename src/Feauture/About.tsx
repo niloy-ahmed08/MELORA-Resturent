@@ -379,10 +379,10 @@ const About = () => {
                 <div className="text-center">
                   <HiOutlineSparkles className="mx-auto text-4xl text-[#D6AD45]" />
                   <p className="mt-2 text-xs font-semibold tracking-[0.2em] text-white">
-                    MÉLORA
+                    MELORA
                   </p>
                   <p className="mt-1 text-[9px] uppercase tracking-widest text-white/40">
-                    Restaurant & Café
+                    Restaurant & Cafe
                   </p>
                 </div>
               </div>

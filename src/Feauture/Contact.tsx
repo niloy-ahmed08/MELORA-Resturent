@@ -69,7 +69,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] px-5 py-24 text-[#f5f1e8] sm:px-8 lg:px-12"
+      className="relative overflow-hidden bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] px-5 py-12 text-[#f5f1e8] sm:px-8 lg:px-12"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute -right-40 top-1/3 h-[450px] w-[450px] rounded-full bg-[#b8860b]/[0.07] blur-[130px]" />

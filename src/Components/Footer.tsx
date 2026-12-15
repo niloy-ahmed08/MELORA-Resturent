@@ -127,7 +127,7 @@ const Footer = () => {
           >
             <a href="#home" className="inline-block">
               <h2 className="text-3xl font-bold tracking-[0.22em] text-white">
-                MÉLORA
+                MELORA
               </h2>
 
               <p className="mt-2 text-[9px] font-medium uppercase tracking-[0.38em] text-[#D6AD45]">
@@ -138,7 +138,7 @@ const Footer = () => {
             <p className="mt-6 max-w-sm text-sm leading-8 text-white/45">
               Where exceptional flavors meet unforgettable moments.
               Experience thoughtfully crafted cuisine, warm hospitality
-              and a refined atmosphere at MÉLORA.
+              and a refined atmosphere at MELORA.
             </p>
 
             {/* Social Media */}
@@ -288,7 +288,7 @@ const Footer = () => {
           <div className="flex flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
 
             <p className="text-xs text-white/35">
-              © {new Date().getFullYear()} MÉLORA Restaurant. All Rights Reserved.
+              © {new Date().getFullYear()} MELORA Restaurant. All Rights Reserved.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-6">

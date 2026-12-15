@@ -65,7 +65,7 @@ const Hero = () => {
         <span className="text-[9px] font-semibold tracking-[0.3em] text-white/60">
           SCROLL TO EXPLORE
         </span>
-        <div className="h-10 w-px bg-gradient-to-b from-[#D6AD45] to-transparent" />
+        <div className="h-10 w-px bg-gradient-to-b from-[#d6ad45f4] to-transparent" />
       </div>
     </section>
   );

@@ -60,7 +60,7 @@ const Navbar = () => {
     <header
       className={`fixed left-0 top-0 z-50 w-full transition-all duration-500 ${
         isScrolled
-          ? "bg-[#111111]/95 shadow-lg backdrop-blur-md"
+          ? " bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] shadow-lg backdrop-blur-md"
           : "bg-transparent"
       }`}
     >
@@ -78,7 +78,7 @@ const Navbar = () => {
         </a>
 
         {/* Desktop Navigation */}
-        <div className="hidden items-center gap-1 rounded-full border border-white/15 bg-[#080808]/70 p-1 shadow-lg backdrop-blur-md lg:flex">
+        <div className="hidden items-center gap-1 rounded-full border border-white/15  bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] p-1 shadow-lg backdrop-blur-md lg:flex">
           {navLinks.map((link) => {
             const isActive = activeLink === link.href;
 
