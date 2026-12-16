@@ -369,7 +369,7 @@ const About = () => {
                   href="#contact"
                   className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 text-xs font-semibold uppercase tracking-wider text-white transition-all duration-300 hover:border-[#D6AD45] hover:text-[#D6AD45]"
                 >
-                  Contact Us
+                  Contact US
                 </a>
               </div>
             </div>

@@ -26,11 +26,11 @@ const Hero = () => {
 
         <div className="max-w-3xl">
           <p className="mb-5 text-[10px] font-bold tracking-[0.35em] text-[#D6AD45] sm:text-xs">
-            WELCOME TO MÉLORA RESTAURANT
+            WELCOME TO MELORA RESTAURANT
           </p>
 
           <h1 className="text-4xl font-semibold leading-[1.15] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            Where Every Bite Becomes a{" "}
+            Where Every Bite Becomes A{" "}
             <span className="text-[#D6AD45]">
               Beautiful Experience.
             </span>

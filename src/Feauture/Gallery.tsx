@@ -183,7 +183,7 @@ const Gallery = () => {
   return (
     <section
       id="gallery"
-      className="relative overflow-hidden  bg-[#0a0f13] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] text-[#f5f1e8] py-24 sm:py-28"
+      className="relative overflow-hidden  bg-[#0a0f13f4] bg-[radial-gradient(ellipse_at_top_left,rgba(184,134,11,0.18),transparent_45%)] text-[#f5f1e8] py-24 sm:py-28"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute -left-40 top-0 h-[450px] w-[450px] rounded-full bg-[#D6AD45]/[0.07] blur-[150px]" />
