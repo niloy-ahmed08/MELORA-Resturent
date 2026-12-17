@@ -63,7 +63,7 @@ const Hero = () => {
       {/* Bottom Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-3 sm:flex">
         <span className="text-[9px] font-semibold tracking-[0.3em] text-white/60">
-          SCROLL TO EXPLORE
+          Scroll to scroll
         </span>
         <div className="h-10 w-px bg-gradient-to-b from-[#d6ad45f4] to-transparent" />
       </div>
