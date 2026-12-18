@@ -215,10 +215,10 @@ const Gallery = () => {
             </h1>
 
             <p className="mt-7 max-w-xl text-sm leading-8 text-white/50 sm:text-base">
-              Discover the Beautifully celebrations, elegants spaces and
-              unforgettable moments that make MÉLORA special. From intimate
+              Discover the Beautifully celebrations, elegant space and
+              unforgettables moments that make MÉLORA Chainess special. From intimate
               gatherings to grand occasions, every moment deserve a
-              remarkable setting.
+              remarkable settings.
             </p>
 
             <a
