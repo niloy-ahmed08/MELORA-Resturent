@@ -279,7 +279,7 @@ const Gallery = () => {
             </div>
 
             <p className="max-w-sm text-sm leading-7 text-white/40">
-              A collection of beautiful Celebrations, refined spaces, and
+              A collection of Beautiful Celebrations, refined Spaces, And
               moments worth sharing.
             </p>
           </div>
