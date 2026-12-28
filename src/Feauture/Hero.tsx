@@ -54,7 +54,7 @@ const Hero = () => {
               href="#contact"
               className="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/5 px-8 py-4 text-[10px] font-bold tracking-[0.18em] text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#D6AD45] hover:bg-[#D6AD45] hover:text-[#111111]"
             >
-              BOOK A TABLE
+              BOOK a TABLE
             </a>
           </div>
         </div>
@@ -63,7 +63,7 @@ const Hero = () => {
       {/* Bottom Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-3 sm:flex">
         <span className="text-[9px] font-semibold tracking-[0.3em] text-white/60">
-          Scroll to scroll
+          Scrolls to Scroll
         </span>
         <div className="h-10 w-px bg-gradient-to-b from-[#d6ad45f4] to-transparent" />
       </div>
