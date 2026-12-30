@@ -238,17 +238,17 @@ const Menu = () => {
           </p>
 
           <h2 className="text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
-            A curated menu for layered
+            A curated menu For layered
             <span className="block font-semibold text-white">
-              flavor and refined pacing
+              flavor and Refined pacing
             </span>
             <span className="mt-1 block font-sans text-[#D6AD45]">
-              flavor and refined pacing
+              flavor and Refined pacing
             </span>
           </h2>
 
           <p className="mt-4 max-w-2xl text-sm leading-7 text-white/55 sm:text-base sm:leading-8">
-            Discover a carefully curated selection of delicious dishes,
+            Discover a carefully curated selection of Delicious dishes,
             prepared with fresh ingredients and crafted to make every moment
             special.
           </p>

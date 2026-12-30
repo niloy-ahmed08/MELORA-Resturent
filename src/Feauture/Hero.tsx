@@ -30,7 +30,7 @@ const Hero = () => {
           </p>
 
           <h1 className="text-4xl font-semibold leading-[1.15] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            Where Every bite Bbecomes A{" "}
+            Where Every bite Becomes A{" "}
             <span className="text-[#D6AD45]">
               Beautiful Experience.
             </span>
