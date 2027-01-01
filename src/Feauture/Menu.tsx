@@ -248,7 +248,7 @@ const Menu = () => {
           </h2>
 
           <p className="mt-4 max-w-2xl text-sm leading-7 text-white/55 sm:text-base sm:leading-8">
-            Discover a carefully curated selection of Delicious dishes,
+            Discover a carefully Curated Selection of Delicious Dishes,
             prepared with fresh ingredients and crafted to make every moment
             special.
           </p>
