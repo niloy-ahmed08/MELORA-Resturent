@@ -351,8 +351,8 @@ const About = () => {
               </h2>
 
               <p className="mt-5 max-w-xl text-sm leading-8 text-white/50 sm:text-base">
-                Join us for delicious food, warm hospitality, and an
-                atmosphere made for great moments. We look forward to welcoming
+                Join us for delicious Food, warm Hospitality, and an
+                atmosphere made For great moments. We look forward to welcoming
                 you.
               </p>
 
@@ -361,7 +361,7 @@ const About = () => {
                   href="#contact"
                   className="group inline-flex items-center gap-3 rounded-full bg-[#D6AD45] px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-black transition-all duration-300 hover:bg-white hover:shadow-[0_5px_25px_rgba(214,173,69,0.2)]"
                 >
-                  Find Our Location
+                  find Our location
                   <HiArrowUpRight className="text-lg transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                 </a>
 
